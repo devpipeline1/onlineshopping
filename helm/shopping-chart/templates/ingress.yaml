@@ -9,7 +9,7 @@ spec:
     - host: myfirst-web.com
       http:
         paths:
-          - path: /
+          - path: /error
             pathType: Prefix
             backend:
               service:
