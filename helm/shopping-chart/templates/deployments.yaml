@@ -131,7 +131,7 @@ spec:
                 name: shopping-config
           readinessProbe:
             httpGet:
-              path: /blabla
+              path: /
               port: http
             initialDelaySeconds: 3
             periodSeconds: 5
