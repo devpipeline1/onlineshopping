@@ -3,12 +3,12 @@ global:
 frontend:
   image:
     repository: devpipeline/online-shop
-    tag: "frontend-api-50622932203"
+    tag: "frontend-api-50623811381"
 productApi:
   image:
     repository: devpipeline/online-shop
-    tag: "product-api-50622932203"
+    tag: "product-api-50623811381"
 orderApi:
   image:
     repository: devpipeline/online-shop
-    tag: "order-api-50622932203"
+    tag: "order-api-50623811381"
