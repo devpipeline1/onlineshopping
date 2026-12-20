@@ -27,7 +27,7 @@ spec:
       storage: 5Gi
 ---
 apiVersion: v1
-kind: PersistentVolumeClaim
+kind: PersistentVolumeClaim1
 metadata:
   name: order-api-data-pvc
   namespace: {{ .Values.global.namespace }}
