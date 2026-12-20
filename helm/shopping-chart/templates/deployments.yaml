@@ -122,7 +122,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: frontend-api-blabla
+          image: {{ .Values.frontend.image.repository }}:{{ .Values.frontend.image.tag }}
           ports:
             - name: http
               containerPort: 80
